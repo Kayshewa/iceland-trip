@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T00:05:14+00:00",
+  "generated_at": "2026-12-25T00:03:55+00:00",
   "status": {
     "mode": "PAPER",
     "regime": "BEAR",
     "position_count": 6,
     "max_positions": 12,
     "deployed_pct": 26,
-    "last_run_date": "2026-12-23",
-    "sessions": 114
+    "last_run_date": "2026-12-24",
+    "sessions": 115
   },
   "performance": {
     "forward": {
@@ -127,7 +127,8 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "strategy": [
         100.0,
@@ -243,7 +244,8 @@
         93.42,
         93.66,
         92.98,
-        93.03
+        93.03,
+        93.25
       ],
       "realized": [
         100.0,
@@ -359,127 +361,129 @@
         103.52,
         103.52,
         103.52,
+        103.52,
         103.52
       ],
       "benchmark": [
         100.0,
-        99.95,
-        101.13,
-        101.93,
-        101.71,
-        101.71,
-        102.45,
-        101.99,
-        101.7,
-        102.53,
-        102.96,
-        102.15,
-        102.53,
-        102.92,
-        101.36,
-        101.17,
-        102.06,
-        101.92,
-        100.69,
-        100.74,
-        101.8,
-        103.3,
-        105.15,
-        104.98,
-        104.79,
-        105.44,
-        105.38,
-        105.04,
-        105.27,
-        104.54,
-        104.76,
-        104.01,
-        104.35,
-        105.08,
-        104.82,
-        104.47,
-        103.72,
-        104.2,
-        105.3,
-        104.91,
-        104.3,
-        103.18,
-        104.07,
-        103.57,
-        103.1,
-        102.64,
-        103.81,
-        103.98,
-        105.53,
-        105.53,
-        104.74,
-        105.25,
-        104.43,
-        104.26,
-        104.0,
-        104.2,
-        104.96,
-        105.66,
-        106.27,
-        106.04,
-        105.54,
-        106.17,
-        106.11,
-        106.09,
-        104.91,
-        105.25,
-        104.1,
-        104.53,
-        104.83,
-        105.43,
-        104.16,
-        103.62,
-        104.34,
-        104.96,
-        105.25,
-        104.93,
-        103.03,
-        102.5,
-        102.87,
-        104.5,
-        99.95,
-        100.26,
-        102.62,
-        102.22,
-        103.56,
-        103.19,
-        102.78,
-        100.8,
-        99.77,
-        99.54,
-        97.53,
-        93.92,
-        98.36,
-        97.87,
-        97.63,
-        99.18,
-        99.83,
-        100.63,
-        100.59,
-        100.66,
-        99.18,
-        98.17,
-        98.64,
-        98.65,
-        95.77,
-        96.04,
-        94.93,
-        93.69,
-        94.79,
-        97.81,
-        99.24,
-        99.89,
-        99.89,
-        100.28
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
       ],
-      "strategy_return": -0.0697,
+      "strategy_return": -0.0675,
       "realized_return": 0.0352,
-      "benchmark_return": 0.0028
+      "benchmark_return": 0.0
     },
     "backtest": {
       "view": "backtest",
@@ -2540,7 +2544,7 @@
     }
   ],
   "regime": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "weights": {
       "spx_vs_200sma": 2.0,
       "spx_vs_50sma": 1.5,
@@ -2552,69 +2556,69 @@
       "spx_5d_mom": 0.5
     },
     "regime": "BEAR",
-    "score": -3.5,
+    "score": 0.5,
     "max_score": 9.5,
     "factors": {
       "spx_vs_200sma": {
         "value": 0,
         "weight": 2.0,
         "contribution": 0.0,
-        "detail": "SPX 7,349 vs 200d SMA 7,382 (-0.5%)"
+        "detail": "SPX 7,378 vs 200d SMA 7,388 (-0.1%)"
       },
       "spx_vs_50sma": {
-        "value": -1,
+        "value": 0,
         "weight": 1.5,
-        "contribution": -1.5,
-        "detail": "SPX 7,349 vs 50d SMA 7,430 (-1.1%)"
+        "contribution": 0.0,
+        "detail": "SPX 7,378 vs 50d SMA 7,411 (-0.4%)"
       },
       "spx_20d_trend": {
         "value": -1,
         "weight": 1.0,
         "contribution": -1.0,
-        "detail": "20d slope -0.14%/day"
+        "detail": "20d slope -0.08%/day"
       },
       "ndx_vs_200sma": {
         "value": 0,
         "weight": 1.0,
         "contribution": 0.0,
-        "detail": "NDX 27,898 vs 200d SMA 28,256 (-1.3%)"
+        "detail": "NDX 27,865 vs 200d SMA 28,283 (-1.5%)"
       },
       "spx_52wk_pos": {
         "value": 1,
         "weight": 1.0,
         "contribution": 1.0,
-        "detail": "SPX at 68th pct of 52w range"
+        "detail": "SPX at 70th pct of 52w range"
       },
       "breadth": {
-        "value": -1,
+        "value": 0,
         "weight": 1.5,
-        "contribution": -1.5,
-        "detail": "38% of basket > 50d SMA"
+        "contribution": 0.0,
+        "detail": "45% of basket > 50d SMA"
       },
       "realized_vol": {
-        "value": -1,
+        "value": 0,
         "weight": 1.0,
-        "contribution": -1.0,
-        "detail": "realized vol 26.4% annualised"
+        "contribution": 0.0,
+        "detail": "realized vol 21.0% annualised"
       },
       "spx_5d_mom": {
         "value": 1,
         "weight": 0.5,
         "contribution": 0.5,
-        "detail": "SPX 5d +5.2%"
+        "detail": "SPX 5d +5.8%"
       }
     },
     "metrics": {
-      "spx_close": 7349.160156,
-      "spx_sma200": 7382.460215,
-      "spx_sma50": 7429.77499,
-      "spx_slope_norm": -0.001368,
-      "spx_52w_pos": 0.681557,
-      "spx_realized_vol": 0.263762,
-      "spx_5d_mom": 0.052198,
-      "ndx_close": 27897.919922,
-      "ndx_sma200": 28256.143643,
-      "breadth_pct": 0.380952,
+      "spx_close": 7378.439941,
+      "spx_sma200": 7388.055413,
+      "spx_sma50": 7411.451377,
+      "spx_slope_norm": -0.000847,
+      "spx_52w_pos": 0.701405,
+      "spx_realized_vol": 0.210187,
+      "spx_5d_mom": 0.05798,
+      "ndx_close": 27865.039062,
+      "ndx_sma200": 28283.491533,
+      "breadth_pct": 0.452381,
       "slope_flat_threshold": 0.0005
     },
     "thresholds": {
@@ -2623,7 +2627,7 @@
     }
   },
   "gates": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "entries_open": false,
     "blocking_gate": "Bull regime",
     "portfolio_gates": [
@@ -2641,7 +2645,7 @@
         "icon": "\ud83d\udcc8",
         "criterion": "Market regime must score BULL (\u2265 5.0 of 9.5). CAUTION / BEAR = hold existing positions only, no new entries.",
         "status": "blocked",
-        "detail": "BEAR (score -3.5)"
+        "detail": "BEAR (score +0.5)"
       },
       {
         "key": "window",
@@ -2730,7 +2734,7 @@
     "note": null
   },
   "funnel": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "regime": "BEAR",
     "stages": [
       {
@@ -2939,69 +2943,69 @@
     },
     "regime_detail": {
       "regime": "BEAR",
-      "score": -3.5,
+      "score": 0.5,
       "max_score": 9.5,
       "factors": {
         "spx_vs_200sma": {
           "value": 0,
           "weight": 2.0,
           "contribution": 0.0,
-          "detail": "SPX 7,349 vs 200d SMA 7,382 (-0.5%)"
+          "detail": "SPX 7,378 vs 200d SMA 7,388 (-0.1%)"
         },
         "spx_vs_50sma": {
-          "value": -1,
+          "value": 0,
           "weight": 1.5,
-          "contribution": -1.5,
-          "detail": "SPX 7,349 vs 50d SMA 7,430 (-1.1%)"
+          "contribution": 0.0,
+          "detail": "SPX 7,378 vs 50d SMA 7,411 (-0.4%)"
         },
         "spx_20d_trend": {
           "value": -1,
           "weight": 1.0,
           "contribution": -1.0,
-          "detail": "20d slope -0.14%/day"
+          "detail": "20d slope -0.08%/day"
         },
         "ndx_vs_200sma": {
           "value": 0,
           "weight": 1.0,
           "contribution": 0.0,
-          "detail": "NDX 27,898 vs 200d SMA 28,256 (-1.3%)"
+          "detail": "NDX 27,865 vs 200d SMA 28,283 (-1.5%)"
         },
         "spx_52wk_pos": {
           "value": 1,
           "weight": 1.0,
           "contribution": 1.0,
-          "detail": "SPX at 68th pct of 52w range"
+          "detail": "SPX at 70th pct of 52w range"
         },
         "breadth": {
-          "value": -1,
+          "value": 0,
           "weight": 1.5,
-          "contribution": -1.5,
-          "detail": "38% of basket > 50d SMA"
+          "contribution": 0.0,
+          "detail": "45% of basket > 50d SMA"
         },
         "realized_vol": {
-          "value": -1,
+          "value": 0,
           "weight": 1.0,
-          "contribution": -1.0,
-          "detail": "realized vol 26.4% annualised"
+          "contribution": 0.0,
+          "detail": "realized vol 21.0% annualised"
         },
         "spx_5d_mom": {
           "value": 1,
           "weight": 0.5,
           "contribution": 0.5,
-          "detail": "SPX 5d +5.2%"
+          "detail": "SPX 5d +5.8%"
         }
       },
       "metrics": {
-        "spx_close": 7349.160156,
-        "spx_sma200": 7382.460215,
-        "spx_sma50": 7429.77499,
-        "spx_slope_norm": -0.001368,
-        "spx_52w_pos": 0.681557,
-        "spx_realized_vol": 0.263762,
-        "spx_5d_mom": 0.052198,
-        "ndx_close": 27897.919922,
-        "ndx_sma200": 28256.143643,
-        "breadth_pct": 0.380952,
+        "spx_close": 7378.439941,
+        "spx_sma200": 7388.055413,
+        "spx_sma50": 7411.451377,
+        "spx_slope_norm": -0.000847,
+        "spx_52w_pos": 0.701405,
+        "spx_realized_vol": 0.210187,
+        "spx_5d_mom": 0.05798,
+        "ndx_close": 27865.039062,
+        "ndx_sma200": 28283.491533,
+        "breadth_pct": 0.452381,
         "slope_flat_threshold": 0.0005
       },
       "thresholds": {
@@ -3013,7 +3017,7 @@
     "breaker": "OK",
     "window_open": true,
     "underwater": {
-      "count": 6,
+      "count": 5,
       "max": null,
       "throttled": false
     },
